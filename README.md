@@ -7,7 +7,7 @@ Bandung, Indonesia &bull; Telkom University
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-7593ff?style=for-the-badge&logo=google-chrome&logoColor=white)](https://nuguaaa.github.io/nugua-portofolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/)
-[![Email](https://img.shields.io/badge/Email-assusphone65%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nuguaandi9@gmail.com)
+[![Email](https://img.shields.io/badge/Email-nuguaandi9%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nuguaandi9@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-nuguaaa-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuguaaa)
 
 <p align="center">
