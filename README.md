@@ -34,6 +34,18 @@
 
 ---
 
+### 📈 Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution Graph" src="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
+
+---
+
 ### ✨ Featured Projects
 
 #### 🧺 [LaundryGue](https://github.com/nuguaaa/LaundryGue) — *Full-Stack Web App (Laravel 11)*
@@ -71,31 +83,6 @@
 #### Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=vscode,git,github,vite,postman&theme=dark" alt="Tools" />
-</p>
-
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution Graph" src="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-</p>
-
----
-
-### 📊 Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nuguaaa&show_icons=true&theme=tokyonight&hide_border=true&title_color=00BFFF&icon_color=00BFFF" alt="Nugua's GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuguaaa&layout=compact&theme=tokyonight&hide_border=true&title_color=00BFFF" alt="Most Used Languages" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nuguaaa&theme=tokyonight&hide_border=true&stroke=00BFFF&ring=00BFFF&fire=00BFFF" alt="GitHub Streak" />
 </p>
 
 <!-- 🌈 Waving Footer -->
