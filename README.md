@@ -24,11 +24,23 @@
 
 ### 🚀 About Me
 
-- 🎓 **D3 Informatics Engineering (RPLA)** at **Telkom University**, Bandung, Indonesia
+- 🎓 **D3 Informatics Engineering (RPLA)** student at **Telkom University**, Bandung, Indonesia
+- 🏫 Vocational high school background in **Software Engineering (RPLA)** with hands-on **internship experience at an IT House** building web solutions from scratch
 - 💻 Passionate about **Full-Stack Web Development**, **UI Engineering**, and **IT Operations**
-- 🌱 Currently building with **Laravel 11**, **React**, **Tailwind CSS**, and **Gemini AI**
-- 💬 Ask me about **HTML, CSS, JavaScript, PHP, Laravel, MySQL, React**
-- 📫 Reach me at **nuguaandi9@gmail.com**
+- 🌱 Currently building with **Laravel 11**, **React**, **Tailwind CSS**, **MySQL (Stored Functions)**, and **Gemini AI**
+- 🛢️ Career goal: Contributing as a **Full-Stack Web Developer & IT Professional** within the **energy and oil & gas sector**
+- 💬 Ask me about **HTML, CSS, JavaScript, PHP, Laravel, MySQL, React, & RESTful APIs**
+- 📫 Reach me at **[nuguaandi9@gmail.com](mailto:nuguaandi9@gmail.com)**
+
+---
+
+### ✨ Featured Projects
+
+| Project | Category | Highlights | Link |
+| :--- | :--- | :--- | :--- |
+| **[LaundryGue](https://github.com/nuguaaa/LaundryGue)** | Full-Stack Web App (Laravel 11) | Smart POS, Workflow State Machine, Dynamic Availability Engine, & Dual-Role Gemini AI (24/7 CS & Staff Copilot). | [Repo →](https://github.com/nuguaaa/LaundryGue) |
+| **[nugua-portofolio](https://github.com/nuguaaa/nugua-portofolio)** | Personal Portfolio | Trilingual developer portfolio (EN/ID/DE), dynamic cost estimator calculator, & Lighthouse 95+ score. | [Live Demo →](https://nuguaaa.github.io/nugua-portofolio/) |
+| **[HoloGesture-3D](https://github.com/nuguaaa/HoloGesture-3D)** | Computer Vision | Real-time 21-point hand landmark detection & tracking using OpenCV and MediaPipe for touchless 3D interaction. | [Repo →](https://github.com/nuguaaa/HoloGesture-3D) |
 
 ---
 
