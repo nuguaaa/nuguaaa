@@ -1,69 +1,76 @@
-<!-- 🔥 Animated Header GIF (Ganti URL src di bawah jika ingin memakai GIF milikmu sendiri) -->
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="MasterHead" width="100%" />
-</p>
+<!-- 🔥 Header GIF (Nanti tinggal taruh file GIF di assets/gif/ lalu aktifkan baris di bawah) -->
+<!-- <p align="center"><img src="./assets/gif/header.gif" alt="Header GIF" width="100%" /></p> -->
 
-<h1 align="center">ANDI <span style="color:#00BFFF;">NUGUA</span></h1>
+<h1 align="center">Hi, I'm <span style="color:#00BFFF;">Andi Nugua</span> 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=435&lines=Full-Stack+Web+Developer+%26+IT+Support;D3+RPLA+at+Telkom+University;Always+learning+new+things!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer+%26+IT+Support;D3+RPLA+at+Telkom+University;Laravel+%E2%80%A2+React+%E2%80%A2+Tailwind+%E2%80%A2+MySQL;Always+learning+new+things!" alt="Typing SVG" />
 </p>
-
-<!-- 🧠 Illustration -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/114583978/236886703-44cf836c-caef-4cfa-b810-7f7397c9a93b.svg" width="100%" />
-</p>
-
-<!-- 🌈 Divider -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=0,2,3,4,5,6&text=&animation=twinkling" />
-</p>
-
----
-
-### About Me
-
-- Passionate about **full-stack web development & IT operations**
-- Currently building with: **Laravel 11**, **React**, **Tailwind CSS**, **Gemini AI**
-- Open to collaborate on **web app & IT system projects**
-- Ask me about: **HTML, CSS, JavaScript, PHP, Laravel, MySQL, React**
-- Reach me at: **nuguaandi9@gmail.com**
-- Fun fact: _Reliable systems start with clean structure and calm debugging_
-
----
-
-### My Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,react,tailwind,bootstrap,nodejs,express,mysql,mongodb,postgres,java,git,github,vscode,vite,postman&theme=light" />
-</p>
-
----
-
----
-
-### Let's Connect!
 
 <p align="center">
   <a href="mailto:nuguaandi9@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/nuguaaa" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://nuguaaa.github.io/nugua-portofolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=nuguaaa&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-<!-- 🔥 View Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nuguaaa&label=Profile%20views&color=0e75b6&style=flat" alt="nuguaaa" />
+### 🚀 About Me
+
+- 🎓 **D3 Informatics Engineering (RPLA)** at **Telkom University**, Bandung, Indonesia
+- 💻 Passionate about **Full-Stack Web Development**, **UI Engineering**, and **IT Operations**
+- 🌱 Currently building with **Laravel 11**, **React**, **Tailwind CSS**, and **Gemini AI**
+- 💬 Ask me about **HTML, CSS, JavaScript, PHP, Laravel, MySQL, React**
+- 📫 Reach me at **nuguaandi9@gmail.com**
+
+---
+
+### 🛠️ Tech Stacks
+
+#### Core Tech Stacks
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,react,tailwind,mysql&theme=dark" alt="Core Tech Stacks" />
 </p>
 
-<!-- 🌈 Divider Footer -->
+#### Other Tech Stacks
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mongodb,postgres,java,threejs&theme=dark" alt="Other Tech Stacks" />
+</p>
+
+#### Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,vite,postman&theme=dark" alt="Tools" />
+</p>
+
+---
+
+### 🧊 3D Isometric Contributions Graph
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&section=footer&customColorList=1,2,3,4,5" />
+  <img src="https://github-contributions-isometric-3d-graphs-embed.vercel.app/api?username=nuguaaa" alt="3D Isometric GitHub Contributions" width="100%" />
+</p>
+
+---
+
+### 📊 Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nuguaaa&show_icons=true&theme=tokyonight&hide_border=true&title_color=00BFFF&icon_color=00BFFF" alt="Nugua's GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuguaaa&layout=compact&theme=tokyonight&hide_border=true&title_color=00BFFF" alt="Most Used Languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nuguaaa&theme=tokyonight&hide_border=true&stroke=00BFFF&ring=00BFFF&fire=00BFFF" alt="GitHub Streak" />
+</p>
+
+<!-- 🌈 Waving Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00BFFF,100:7593ff&section=footer" />
 </p>
