@@ -36,11 +36,23 @@
 
 ### ✨ Featured Projects
 
-| Project | Category | Highlights | Link |
-| :--- | :--- | :--- | :--- |
-| **[LaundryGue](https://github.com/nuguaaa/LaundryGue)** | Full-Stack Web App (Laravel 11) | Smart POS, Workflow State Machine, Dynamic Availability Engine, & Dual-Role Gemini AI (24/7 CS & Staff Copilot). | [Repo →](https://github.com/nuguaaa/LaundryGue) |
-| **[nugua-portofolio](https://github.com/nuguaaa/nugua-portofolio)** | Personal Portfolio | Trilingual developer portfolio (EN/ID/DE), dynamic cost estimator calculator, & Lighthouse 95+ score. | [Live Demo →](https://nuguaaa.github.io/nugua-portofolio/) |
-| **[HoloGesture-3D](https://github.com/nuguaaa/HoloGesture-3D)** | Computer Vision | Real-time 21-point hand landmark detection & tracking using OpenCV and MediaPipe for touchless 3D interaction. | [Repo →](https://github.com/nuguaaa/HoloGesture-3D) |
+#### 🧺 [LaundryGue](https://github.com/nuguaaa/LaundryGue) — *Full-Stack Web App (Laravel 11)*
+![Laravel](https://img.shields.io/badge/Laravel_11-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75C4?style=flat-square&logo=google&logoColor=white)
+- Comprehensive laundry operational system with **Smart POS**, **Workflow State Machine**, and **Dynamic Availability Engine**.
+- Integrated **Dual-Role Gemini AI** (24/7 Customer Service & Staff Copilot) for automated support and operations.
+- 🔗 [View Repository →](https://github.com/nuguaaa/LaundryGue)
+
+#### 🌐 [nugua-portofolio](https://github.com/nuguaaa/nugua-portofolio) — *Personal Portfolio & Showcase*
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+- High-performance developer portfolio featuring **trilingual localization (EN / ID / DE)** and a **dynamic cost estimator calculator**.
+- Optimized for speed and accessibility with a **Lighthouse 95+ score**.
+- 🔗 [Live Demo →](https://nuguaaa.github.io/nugua-portofolio/) &bull; [View Repository →](https://github.com/nuguaaa/nugua-portofolio)
+
+#### 🖐️ [HoloGesture-3D](https://github.com/nuguaaa/HoloGesture-3D) — *Computer Vision & Gesture Tracking*
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+- Real-time **21-point hand landmark detection & tracking** using OpenCV and MediaPipe.
+- Built as a foundation for **touchless 3D interaction** and gesture-controlled interfaces.
+- 🔗 [View Repository →](https://github.com/nuguaaa/HoloGesture-3D)
 
 ---
 
