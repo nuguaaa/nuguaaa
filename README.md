@@ -1,5 +1,5 @@
-<!-- 🔥 Header GIF (Nanti tinggal taruh file GIF di assets/gif/ lalu aktifkan baris di bawah) -->
-<!-- <p align="center"><img src="./assets/gif/header.gif" alt="Header GIF" width="100%" /></p> -->
+<!-- 🔥 Header GIF -->
+<p align="center"><img src="./assets/gif/header.gif" alt="Header GIF" width="100%" /></p>
 
 <h1 align="center">Hi, I'm <span style="color:#00BFFF;">Andi Nugua</span> 👋</h1>
 
