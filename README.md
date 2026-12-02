@@ -51,6 +51,14 @@
 
 ---
 
+### 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
+
+---
+
 ### 📊 Statistics
 
 <p align="center">
