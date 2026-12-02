@@ -51,10 +51,10 @@
 
 ---
 
-### 🐍 Contribution Snake
+### 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/nuguaaa/nuguaaa/output/github-contribution-grid-snake-dark.svg" alt="Contribution Graph" width="100%" />
 </p>
 
 ---
