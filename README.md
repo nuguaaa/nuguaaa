@@ -51,14 +51,6 @@
 
 ---
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nuguaaa&theme=tokyo-night&hide_border=true&area=true&custom_title=Nugua%27s%20Contribution%20Graph" alt="Nugua's Contribution Graph" width="100%" />
-</p>
-
----
-
 ### 📊 Statistics
 
 <p align="center">
